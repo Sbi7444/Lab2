@@ -3,7 +3,8 @@
 
 int function(int x){
 	x=x-2;
-	x=function(x);
+	if(x==0)
+		x=function(x); // ma gandesc ca asta se vrea cu cat se imparte 2 
 	return x;
 }
 
@@ -14,7 +15,7 @@ int main(){
 		a=function(a);
 		i++;
 	}
-	printf("%d", i);
+	printf("%d\n", i);
 	return 0;	
 }
 
